@@ -1,4 +1,4 @@
-# Selected Work — Rizali Ahmad Nugraha
+# Rizali Ahmad Nugraha
 
 Senior Software Engineer · Technical Project Manager · AI Infrastructure Specialist
 South Tangerang, Indonesia · [rizaliahmd@gmail.com](mailto:rizaliahmd@gmail.com) · [github.com/nolpersen](https://github.com/nolpersen)
@@ -13,6 +13,8 @@ software through **AI-assisted workflows** against coding standards I wrote, own
 architecture, code review, security, and operations myself.
 
 ---
+
+## Products & Projects
 
 ### ERP Muhafiz
 Internal ERP running in production for a three-company construction and contracting group: the full
