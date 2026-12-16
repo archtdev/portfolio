@@ -31,22 +31,6 @@ Flutter apps cover POS, waiter, kitchen, guest, customer, and store-audit roles.
 
 `PHP` `Laravel` `Dart` `Flutter` `TypeScript` `Next.js` `React` `Fastify` `MySQL`
 
-### Inodix S3
-Enterprise S3-compatible object storage built from scratch and shipped as a single Go binary:
-erasure coding, multi-group Raft metastore, IAM, KMS, lifecycle, replication, tiering, cluster DNS,
-and an embedded React console. Extends into a hardened OS appliance for storage nodes and a
-licensing and support portal.
-
-`Go` `Raft` `gRPC` `React` `TypeScript` `PostgreSQL`
-
-### KALOG Platform — PT Kereta Api Logistik
-Modernisation of the COINS rail-container and terminal systems into 20+ Java / Spring Boot services
-on a shared PostgreSQL platform with Kafka event streaming and a React superapp. Built the User
-Management module acting as the identity provider (RS256 JWT with JWKS, password policy, session
-limits, security logs), plus the Depo and SMART Terminal modules.
-
-`Java` `Spring Boot` `PostgreSQL` `Kafka` `React`
-
 ### CEISA — Directorate General of Customs and Excise
 Maintained core Java / Spring Boot modules and ran code reviews on Indonesia's national customs and
 excise system, alongside Redis Data Integration and DNS infrastructure for Bapenda DKI Jakarta.
