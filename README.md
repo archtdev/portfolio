@@ -3,10 +3,10 @@
 Senior Software Engineer · Technical Project Manager · AI Infrastructure Specialist
 South Tangerang, Indonesia · [rizaliahmd@gmail.com](mailto:rizaliahmd@gmail.com) · [github.com/archtdev](https://github.com/archtdev)
 
-Systems I designed, built, and still operate — enterprise ERP, object storage, national customs and
-rail-logistics platforms, API management, and AI-driven security tooling. Most are self-hosted,
-on-premise systems for Indonesian government institutions, state-owned enterprises, and corporate
-clients. Source repositories are private; happy to walk through any of them in detail.
+Systems I designed, built, and still operate — enterprise ERP, a national customs platform, hotpot
+restaurant operations, container and server management, and enterprise content management. Most are
+self-hosted, on-premise systems for Indonesian government institutions, state-owned enterprises, and
+corporate clients. Source repositories are private; happy to walk through any of them in detail.
 
 Hands-on core: **PHP, Laravel, SQL** and system design. Across other stacks I deliver production
 software through **AI-assisted workflows** against coding standards I wrote, owning the
@@ -36,20 +36,6 @@ Maintained core Java / Spring Boot modules and ran code reviews on Indonesia's n
 excise system, alongside Redis Data Integration and DNS infrastructure for Bapenda DKI Jakarta.
 
 `Java` `Spring Boot` `Redis` `DNS`
-
-### AegisFlow AI
-Tri-mode AI penetration-testing agent — black-box, grey-box, and white-box — that reverse-engineers
-a target CRM and is scored against ground truth inside an isolated, zero-data-exfiltration sandbox.
-Built as a proof of concept for Telkomsel; 23 seeded vulnerabilities, 212 passing tests.
-
-`Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Redis`
-
-### Gorilla Gateway
-Self-hosted, multi-tenant API management control plane on top of Kong OSS. Reduces gateway
-operations to a simple API → Plan → Subscriber model, with RBAC, SSO, audit trails, and air-gapped
-deployment.
-
-`TypeScript` `Hono` `Vue 3` `Kong OSS`
 
 ### Nusabyte Pod
 Single-container platform for operating Docker, Compose, and Kubernetes across many hosts:
